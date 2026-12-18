@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Real stack</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+     crossorigin="anonymous" referrerpolicy="no-referrer" />
+     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+     
+</head>
+
+<body>
+    <nav class="navbar bg-dark fixed-top p-0">
+        <div class="container ">
+            <img src="images/logo-min.png" alt="">
+            <button class="navbar-toggler t" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar"
+                aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar"
+                aria-labelledby="offcanvasNavbarLabel">
+                <div class="offcanvas-header bg-dark">
+                    <h5 class="offcanvas-title " id="offcanvasNavbarLabel"><img src="images/logo-min.png" alt=""></h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                </div>
+                <div class="offcanvas-body list">
+                    <ul class="navbar-nav justify-content-end flex-grow-1 p-3">
+                        <li class="nav-item">
+                            <a class="nav-link active text-white fw-bold" aria-current="page" href="#">Home</a>
+                        </li>
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle text-white fw-bold" href="#" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                Calculation
+                            </a>
+                            <ul class="dropdown-menu l">
+                                <li><a class="dropdown-item la" href="#">Search</a></li>
+                                <li><a class="dropdown-item la" href="#">Search</a></li>
+
+                            </ul>
+                        </li>
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle text-white fw-bold" href="#" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                Popular Location
+                            </a>
+                            <ul class="dropdown-menu l ">
+                                <li><a class="dropdown-item la" href="#">Search</a></li>
+                                <li><a class="dropdown-item la " href="#">Search</a></li>
+
+                            </ul>
+                        </li>
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle text-white fw-bold" href="#" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                Information Hub
+                            </a>
+                            <ul class="dropdown-menu l">
+                                <li><a class="dropdown-item la" href="#">Search</a></li>
+                                <li><a class="dropdown-item la" href="#">Search</a></li>
+
+                            </ul>
+                        </li>
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle text-white fw-bold " href="#" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                Property Search
+                            </a>
+                            <ul class="dropdown-menu l">
+                                <li><a class="dropdown-item la" href="#">Search</a></li>
+                                <li><a class="dropdown-item la" href="#">Search</a></li>
+
+                            </ul>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link active text-warning fw-bold" aria-current="page" href="#">
+                                Call:(705) 500-6895
+                            </a>
+                        </li>
+                    </ul>
+
+                </div>
+            </div>
+        </div>
+    </nav>
+
+
+    <!--Part 1-->
+    <div class="outer">
+
+
+        <div id="carouselExampleInterval" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active" data-bs-interval="2000">
+                    <img src="images/banner-1-min.jpg" class="d-block w-100" alt="...">
+                </div>
+                <div class="carousel-item" data-bs-interval="2000">
+                    <img src="images/banner_2-min.jpg" class="d-block w-100" alt="...">
+                </div>
+                <div class="carousel-item" data-bs-interval="2000">
+                    <img src="images/banner_3-min.jpg" class="d-block w-100" alt="...">
+                </div>
+            </div>
+
+        </div>
+
+        <div class="inner">
+            <div class="box1 ">
+                <ul class="banner">
+                    <li><a href="#">Buy </a></li>
+                    <li><a href="#">|</a></li>
+                    <li><a href="#">Sell</a></li>
+                    <li><a href="#">|</a></li>
+                    <li><a href="#">Invest</a></li>
+                </ul>
+                <h2 class="text-white">WE DELIVER VALUE</h2>
+                <h5 class="text-white mb-4">Did you know you can bundle and save?</h5>
+
+                <div class="container ">
+                    <div class="row">
+                        <div class="d-flex justify-content-start">
+                            <div class="col-2"></div>
+                            <div class="col-6 ">
+                                <div class="input-group mb-3 ">
+                                    <input class="form-control rounded-0 p-3" type="text"
+                                        value="Search by Street Address or MLS#" aria-label="readonly input example"
+                                        readonly>
+
+
+                                </div>
+                            </div>
+                            <div class="col-4 ">
+                                <div class="d-grid">
+                                    <button class=" rounded-0 p-3 b1 border border-0" type="button"
+                                        id="button-addon2">SEARCH</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!--Part 2-->
+
+    <div class="container">
+        <div class="row m-3">
+            <div class="col-6 mt-5 ">
+                <h1 class="text-black">ABOUT RAKESH PATEL</h1>
+                <h5 class="h">Real Estate Broker</h5>
+                <p class="pa">lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor
+                    invidunt ut
+                    labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores
+                    et ea
+                    rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem
+                    ipsum dolor
+                    sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore
+                    magna
+                    aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum.</p>
+            </div>
+            <div class="col-6">
+                <img src="images/man-img-min.jpg" alt="" width="400px" height="400px">
+            </div>
+        </div>
+    </div>
+
+
+    <!--Part 3-->
+
+    <div class="main">
+        <div class="sub mt-3">
+            <h2 class="text-white s1">Our Featured Listings</h2>
+            <h6 class="text-white mt-1 s2 ">View our latest properties.</h6>
+
+
+            <hr class="border border-primary border-3 opacity-75">
+
+
+
+            <div class="sub1 mt-5">
+                <div class="container">
+                <div class="row">
+                    <div class="col-4">
+                        <div class="card" style="width: 18rem;">
+                            <div class="c1">
+                                <img src="images/list-image-1-min.jpg" class="card-img-top" alt="...">
+                                <div class="c2">
+                                    <button type="button" class="btn btn-warning rounded-0">$899,900</button>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title text-center">120 Front ST #917 <br> Toronto , ON</h5>
+                                <p class="icons mt-3 text-center">
+                                    <i class="bi bi-square-fill"></i> Area(sq.ft) &nbsp; <i
+                                        class="bi bi-house-door-fill"></i> 5 Rooms
+                                    &nbsp; <i class="fa-solid fa-bed"></i> 3 Beds &nbsp; <i
+                                        class="fa-solid fa-bath"></i> 2 Baths
+                                    <i class="fa-solid fa-car"></i> 1.5 Garage
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-4">
+
+                        <div class="card" style="width: 18rem;">
+                            <div class="c1">
+                                <img src="images/list-image-2-min.jpg" class="card-img-top" alt="...">
+                                <div class="c2">
+                                    <button type="button" class="btn btn-warning rounded-0">$345,000</button>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title text-center">80 Front ST #917 <br> Toronto , ON</h5>
+                                <p class="icons mt-3 text-center">
+                                    <i class="bi bi-square-fill"></i> Area(sq.ft) &nbsp; <i
+                                        class="bi bi-house-door-fill"></i> 5 Rooms
+                                    &nbsp; <i class="fa-solid fa-bed"></i> 3 Beds &nbsp; <i
+                                        class="fa-solid fa-bath"></i> 2 Baths
+                                    <i class="fa-solid fa-car"></i> 1.5 Garage
+                                </p>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="col-4">
+
+                        <div class="card" style="width: 18rem;">
+                            <div class="c1">
+                                <img src="images/list-image-3-min.jpg" class="card-img-top" alt="...">
+                                <div class="c2">
+                                    <button type="button" class="btn btn-warning rounded-0">$799,900</button>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title text-center">990 Front ST #917 <br> Toronto , ON</h5>
+                                <p class="icons mt-3 text-center">
+                                    <i class="bi bi-square-fill"></i> Area(sq.ft) &nbsp; <i
+                                        class="bi bi-house-door-fill"></i> 5 Rooms
+                                    &nbsp; <i class="fa-solid fa-bed"></i> 3 Beds &nbsp; <i
+                                        class="fa-solid fa-bath"></i> 2 Baths
+                                    <i class="fa-solid fa-car"></i> 1.5 Garage
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    
+
+                        
+                    
+
+                </div>
+                <div class="d-flex justify-content-center">
+                <button type="button" class=" b3 rounded-0 px-5 py-3 border border-0">VIEW ALL LISTINGS</button>
+                </div>
+            </div>
+            </div>
+        </div>
+
+    </div>
+
+
+    <!--Part 4-->
+
+  <div class="container">
+    <div class="row">
+      <h1 class="text-black text-center mt-5">Our Services</h1>
+      <div class="col-3 ">
+
+        <div class="card text-center rounded-0 mt-5" >
+          <div class="card-header bg-dark p-0 rounded-0">
+            <h5 class="text-white  text-center">BUYERS</h5>
+          </div>
+          <div class="card-body cc rounded-0">
+            <i class="fa-solid fa-key box"></i>
+            <p class="card-text text-white">Absolutely 100% gauranteed ! ...</p>
+            <a href="#" class="btn btn-outline-light rounded-0 px-4 py-2 mt-3">Read More</a>
+          </div>
+        </div>
+
+      </div>
+      <div class="col-3">
+
+        <div class="card text-center rounded-0 mt-5" >
+          <div class="card-header bg-dark p-0 rounded-0">
+            <h5 class="text-white  text-center">Free CMA</h5>
+          </div>
+          <div class="card-body cc rounded-0">
+            <i class="fa-solid fa-house-circle-check box"></i>
+            <p class="card-text text-white">Absolutely 100% gauranteed ! ...</p>
+            <a href="#" class="btn btn-outline-light rounded-0 px-4 py-2 mt-3">Read More</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-3">
+
+        <div class="card text-center rounded-0 mt-5" >
+          <div class="card-header bg-dark p-0 rounded-0">
+            <h5 class="text-white  text-center">Gauranteed</h5>
+          </div>
+          <div class="card-body cc rounded-0">
+            <i class="fa-solid fa-award box"></i>
+            <p class="card-text text-white">Absolutely 100% gauranteed ! ...</p>
+            <a href="#" class="btn btn-outline-light rounded-0 px-4 py-2 mt-3">Read More</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-3">
+
+        <div class="card text-center rounded-0 mt-5" >
+          <div class="card-header bg-dark p-0 rounded-0">
+            <h5 class="text-white  text-center">RENT</h5>
+          </div>
+          <div class="card-body cc rounded-0">
+            <i class="fa-regular fa-house box"></i>
+            <p class="card-text text-white">Absolutely 100% gauranteed ! ...</p>
+            <a href="#" class="btn btn-outline-light rounded-0 px-4 py-2 mt-3">Read More</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!--Part 5-->
+
+  <div class="part2  ">
+    <div class="p2 ">
+
+      <h4 class="text-white s1 mt-5">PRE-CONSTRUTION PROPERTIES</h4>
+      <h6 class="text-white mt-1 s2 ">View our latest properties.</h6>
+
+      <div class="row mt-5 ">
+        <div class="col-4 rw ">
+          <div class="card rounded-0 position-relative b " style="min-height: 180px;">
+            <img src="img/12345.PNG"
+              class="card-img-top w-75 mx-auto position-absolute top-0 start-50 translate-middle" alt="..."
+             >
+
+            <div class="card-body d-flex justify-content-center align-items-end ">
+              <h2 class="text-white">Featured Condos</h2>
+            </div>
+          </div>
+        </div>
+        <div class="col-4 rw ">
+          <div class="card rounded-0 position-relative b " style="min-height: 180px;">
+            <img src="img/img1.PNG" class="card-img-top w-75 mx-auto position-absolute top-0 start-50 translate-middle"
+              alt="...">
+
+            <div class="card-body d-flex justify-content-center align-items-end ">
+              <h2 class="text-white">Featured Condos</h2>
+            </div>
+          </div>
+        </div>
+        <div class="col-4 rw ">
+          <div class="card rounded-0 position-relative b " style="min-height: 180px;">
+            <img src="img/img2.PNG" class="card-img-top w-75 mx-auto position-absolute top-0 start-50 translate-middle"
+              alt="..." >
+
+            <div class="card-body d-flex justify-content-center align-items-end ">
+              <h2 class="text-white">Featured Condos</h2>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+
+  <!--Part 6-->
+
+  <div class="row r ">
+
+    <div class="col-4 mg ">
+      <img src="images/footer-logo-min.png" alt="">
+      <h5 class="text-white mt-2">Homelife Miracle Realty Ltd.</h5>
+      <p class="par text-white">5010 steels Ave w, unit 11,
+        Toronto on M9V 5C6.</p>
+      <h6 class="text-white fw-light">Tel:- 416- 747-9777</h6>
+      <h6 class="text-white fw-light">Fax:- 416-747-7135.</h6>
+    </div>
+    <div class="col-4 mg">
+      <h4 class="text-white fw-bold ">Quick Link</h4>
+     
+      <ul class="nav">
+        <li><a href="#"><i class="bi bi-caret-right-fill ico"></i> &nbsp;FIRST TIME HOME BUYERS</a></li>
+        <li><a href="#"><i class="bi bi-caret-right-fill ico"></i> &nbsp;PRICE DROP ALERT</a></li><br>
+        <li><a href="#"><i class="bi bi-caret-right-fill ico"></i> &nbsp;FREE HOME EVALUATION</a></li>
+        <li><a href="#"><i class="bi bi-caret-right-fill ico"></i> &nbsp;FIND YOUR DREAM HOME</a></li>
+        <li><a href="#"><i class="bi bi-caret-right-fill ico"></i> &nbsp;SELL MY HOME</a></li>
+
+      </ul>
+      
+    </div>
+    <div class="col-4 mg">
+      <h4 class="text-white fw-bold ">Contact Detail</h4>
+      <h5 class="text-white fw-bold ">RAKESH PATEL Real Estate Agent</h5>
+
+      <br>
+
+
+      <h6 class="text-white fw-light">Call: (705) 500-8090</h6>
+      <h6 class="text-white fw-light">Email: rdpatelbroker@gmail.com</h6>
+
+      <br>
+      <div class="d-flex ">
+        <h6 class="text-white fs-3"><i class="bi bi-facebook"></i></h6>
+        &nbsp;&nbsp;<h6 class="text-white fs-3"><i class="bi bi-instagram"></i></h6>
+      </div>
+    </div>
+    <p class="text-white text-center mt-5">Copyright © 2022 Rakesh Patel, Real Estate Agent @ HOMELIFE/MIRACLE REALTY
+      LTD,Brokerage, Independently Owned & Operated, All Right Reserved</p>
+  </div>
+
+  <div class="footer foot p-5 ">
+    <p class="text-center text-white mb-2">Disclaimer: This website may only be used by consumers that have a bona fide interest in the purchase, sale, or
+      lease of real estate of the type being offered via the website, as well as that the data is deemed reliable but is
+      not guaranteed accurate by TREB.</p>
+
+    <div class="d-flex justify-content-center ">
+      <img src="img/icon1.PNG" alt="">
+      &nbsp;<img src="img/icon2.PNG" alt="">
+    </div>
+  </div>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
